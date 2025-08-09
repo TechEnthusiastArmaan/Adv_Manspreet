@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="640" viewBox="0 0 560 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1b2e" />
+      <stop offset="1" stop-color="#0a1322" />
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="640" rx="22" fill="url(#bg)"/>
+  <circle cx="280" cy="220" r="110" fill="#dbeafe"/>
+  <path d="M280 140c32 0 58 26 58 58s-26 58-58 58-58-26-58-58 26-58 58-58z" fill="#1f2937"/>
+  <rect x="120" y="320" width="320" height="180" rx="20" fill="#16243b"/>
+  <path d="M160 410c22-40 68-70 120-70s98 30 120 70" stroke="url(#acc)" stroke-width="8" fill="none"/>
+  <text x="280" y="540" font-family="Inter, Arial" font-size="34" text-anchor="middle" fill="#e5edf7">Advocate Manspreet Singh</text>
+</svg>
+
+
+

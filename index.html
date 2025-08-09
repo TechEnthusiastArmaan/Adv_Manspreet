@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Manspreet Singh | Advocate – Portfolio</title>
+    <meta name="description" content="Portfolio website of Advocate Manspreet Singh. Punjab & Haryana High Court. Legal services including criminal law, corporate law, mediation, drafting, and legal research." />
+    <link rel="canonical" href="https://example.com/" />
+
+    <!-- OpenGraph -->
+    <meta property="og:title" content="Manspreet Singh | Advocate" />
+    <meta property="og:description" content="Advocate – Punjab & Haryana High Court. View profile, experience, and contact for consultation." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/profile.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "name": "Advocate Manspreet Singh",
+      "image": "https://example.com/assets/profile.svg",
+      "areaServed": ["Punjab", "Haryana", "Chandigarh"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ludhiana",
+        "postalCode": "141116",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91-98778-16454",
+      "email": "adv.manspreetsingh@gmail.com",
+      "url": "https://example.com/",
+      "founder": {
+        "@type": "Person",
+        "name": "Manspreet Singh"
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <!-- Disclaimer Modal (BCI Compliance) -->
+    <div id="disclaimer" class="modal" aria-hidden="true" role="dialog" aria-labelledby="disclaimer-title" aria-describedby="disclaimer-desc">
+      <div class="modal-card">
+        <div class="modal-header">
+          <img src="assets/scales.svg" alt="Legal scales icon" class="icon" />
+          <h2 id="disclaimer-title">Important Disclaimer</h2>
+        </div>
+        <p id="disclaimer-desc" class="modal-body">
+          The Bar Council of India does not permit advertisement or solicitation by advocates in any form or manner. This website is for informational purposes only. By clicking “Proceed”, you acknowledge that you are seeking information about the advocate on your own accord and there has been no solicitation, invitation or inducement of any sort whatsoever.
+        </p>
+        <div class="modal-actions">
+          <button id="proceedBtn" class="btn primary">Proceed</button>
+          <button id="leaveBtn" class="btn ghost">Leave</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-header">
+      <div class="container nav">
+        <a href="#home" class="brand" aria-label="Manspreet Singh, Advocate">
+          <img src="assets/logo.svg" alt="MS monogram" />
+          <span>Manspreet Singh</span>
+        </a>
+        <nav id="nav" class="nav-links" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#practice">Practice Areas</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="menuBtn" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1><span class="eyebrow">Advocate</span> Manspreet Singh</h1>
+          <p class="subtitle">Punjab & Haryana High Court • Litigation • Mediation • Legal Research</p>
+          <div class="cta">
+            <a class="btn primary" href="#contact">Schedule a Consultation</a>
+            <a class="btn ghost" href="assets/Manspreet_Singh_CV.pdf" download="Manspreet_Singh_CV.pdf" type="application/pdf">Download CV</a>          </div>
+          <div class="meta">
+            <a href="tel:+919877816454">+91 98778 16454</a>
+            <span>•</span>
+            <a href="mailto:adv.manspreetsingh@gmail.com">adv.manspreetsingh@gmail.com</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="portrait">
+            <img src="assets/profile.jpg" alt="Portrait of Advocate Manspreet Singh" />
+          </div>
+        </div>
+      </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>About</h2>
+          <p>
+            Possesses a Bachelor's Degree in Law. Passionate advocate motivated to positively impact individuals with knowledgeable and caring legal support. Detail‑oriented team player with strong organizational skills and excellent multitasking and problem‑solving abilities. Ability to handle multiple matters simultaneously with a high degree of accuracy.
+          </p>
+          <ul class="checklist">
+            <li>Clear and concise drafting: motions, briefs, pleadings</li>
+            <li>Advisory across varied legal issues; rights and options explained</li>
+            <li>Mediation, negotiation and settlement strategies</li>
+            <li>Highest ethical standards and client‑centric communication</li>
+          </ul>
+        </div>
+        <aside class="fact-card">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li><strong>Base</strong> Ludhiana, Punjab (141116)</li>
+            <li><strong>Courts</strong> Punjab & Haryana High Court</li>
+            <li><strong>Languages</strong> Punjabi (C1), English (B2), Hindi (B2)</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Practice Areas -->
+    <section id="practice" class="section alt">
+      <div class="container">
+        <h2>Practice Areas</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="assets/icon-gavel.svg" alt="Criminal Law" />
+            <h3>Criminal Law</h3>
+            <p>Defence strategy, bail applications, quashing petitions, and trial support.</p>
+          </article>
+          <article class="card">
+            <img src="assets/icon-brief.svg" alt="Corporate & Commercial" />
+            <h3>Corporate & Commercial</h3>
+            <p>Contracts, compliances and advisory for SMEs; risk assessment and policies.</p>
+          </article>
+          <article class="card">
+            <img src="assets/icon-balance.svg" alt="Civil Litigation" />
+            <h3>Civil Litigation</h3>
+            <p>Injunctions, recovery suits, property disputes and writs.</p>
+          </article>
+          <article class="card">
+            <img src="assets/icon-feather.svg" alt="Drafting & Research" />
+            <h3>Drafting & Research</h3>
+            <p>Well‑researched pleadings and persuasive submissions backed by precedent.</p>
+          </article>
+          <article class="card">
+            <img src="assets/icon-handshake.svg" alt="Mediation & Negotiation" />
+            <h3>Mediation & Negotiation</h3>
+            <p>Favourable settlements through principled negotiation and mediation.</p>
+          </article>
+          <article class="card">
+            <img src="assets/icon-constitution.svg" alt="Constitutional" />
+            <h3>Constitutional</h3>
+            <p>Writ remedies and public law issues before constitutional courts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <div class="event">
+            <div class="when">2023 – Present</div>
+            <div class="what">
+              <h3>Advocate – Punjab & Haryana High Court</h3>
+              <ul>
+                <li>Drafted motions, briefs and pleadings for hearings and trials.</li>
+                <li>Advised clients on rights, remedies and strategies.</li>
+                <li>Negotiated settlements with effective mediation tactics.</li>
+                <li>Maintained ethical standards and transparent communication.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section alt">
+      <div class="container two-col">
+        <div>
+          <h2>Education</h2>
+          <ul class="edu">
+            <li>
+              <h3>Bachelor of Laws (B.A. LL.B.)</h3>
+              <p>Punjab School of Law – Punjabi University, 2023</p>
+            </li>
+            <li>
+              <h3>Senior Secondary (+2)</h3>
+              <p>Punjab School Education Board — 84.44%</p>
+            </li>
+            <li>
+              <h3>Matriculation (10)</h3>
+              <p>Punjab School Education Board — 91.38%</p>
+            </li>
+          </ul>
+        </div>
+        <aside class="fact-card">
+          <h3>Extracurricular</h3>
+          <ul>
+            <li>Member of political student organisation</li>
+            <li>Organised multiple events</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Contact</h2>
+          <p>
+            For consultations or queries, please use the form or reach out directly via phone or email.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <img src="assets/icon-phone.svg" alt="Phone" />
+              <a href="tel:+919877816454">+91 98778 16454</a>
+            </li>
+            <li>
+              <img src="assets/icon-mail.svg" alt="Email" />
+              <a href="mailto:adv.manspreetsingh@gmail.com">adv.manspreetsingh@gmail.com</a>
+            </li>
+            <li>
+              <img src="assets/icon-pin.svg" alt="Address" />
+              Ludhiana, Punjab 141116
+            </li>
+          </ul>
+        </div>
+        <form name="contact" method="POST" action="https://formsubmit.co/adv.manspreetsingh@gmail.com" class="contact-form">
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_subject" value="New enquiry from manspreet-advocate portfolio" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_next" value="./?success=1#contact" />
+          <p class="hidden">
+            <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+          </p>
+          <div class="grid">
+            <label>
+              <span>Full Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@email.com" required />
+            </label>
+          </div>
+          <label>
+            <span>Phone</span>
+            <input type="tel" name="phone" placeholder="+91 …" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="How can I help?" required></textarea>
+          </label>
+          <button type="submit" class="btn primary full">Send Message</button>
+          <p id="formStatus" class="fine-print" aria-live="polite" style="display:none"></p>
+          <p class="fine-print">By submitting, you agree to be contacted for the stated purpose. No advertising or solicitation is intended.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="brand-col">
+          <a class="brand" href="#home"><img src="assets/logo.svg" alt="MS" /><span>Manspreet Singh</span></a>
+          <p class="foot-note">© <span id="year"></span> Manspreet Singh. All rights reserved.</p>
+        </div>
+        <nav class="foot-links">
+          <a href="#about">About</a>
+          <a href="#practice">Practice Areas</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+  </html>
+
+

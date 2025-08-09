@@ -1,0 +1,3 @@
+Place the client's PDF CV here as Manspreet-Singh-CV.pdf and update index.html link if needed.
+
+
